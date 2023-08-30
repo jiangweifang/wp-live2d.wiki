@@ -21,6 +21,8 @@
 
 > 保存好之后，您就可以获得这个路径，例如：https://[您的域名]/wp-content/plugins/live-2d/model/[模型名称]/[模型名称].model3.json 
 
+> **【推荐方法】** 您也可以将模型上传至阿里云OSS 或者腾讯云COS，以保证版权不被侵害。
+
 > 当然，您可能有更好的办法，比如放到Github中，这样也可以，例如：https://raw.githubusercontent.com/Live2D/CubismWebSamples/develop/Samples/Resources/Mao/Mao.model3.json
 或者https://cdn.jsdelivr.net/gh/live2d/CubismWebSamples@develop/Samples/Resources/Mao/Mao.model3.json
 > 但是即使您使用jsdelivr，仍然会被指向原始地址，所以在大陆地区不建议这样使用。
@@ -32,5 +34,9 @@
 > 使用您自己的模型将会导致前台无法切换模型，请在后台设置关闭那两个按钮。
 
 > 3. 模型皮肤（材质）：您需要控制您的模型材质，不要过大，建议到2048即可，否则加载模型的时间会很长。
+
+2. 安全问题：
+> 1. 请自行保证自己模型的版权，您可以通过上传到阿里云OSS 或者腾讯云COS通过防盗链和跨域保护来保证自己的模型不被盗用。
+> 2. 创意工坊目前不支持自行上传，因为我不能通过开源代码保护您的版权。
 
 - 如果有什么问题可以提交Issues 或者加我QQ 我会继续补充文档内容。
