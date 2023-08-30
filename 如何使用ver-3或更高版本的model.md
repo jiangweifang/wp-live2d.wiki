@@ -2,7 +2,7 @@
 - 本wiki是给您演示如何使用这种模型。
 
 1. 首先：请付费。由于Live2D株式会社要求在使用其扩展时必须付费使用，本人（个人开发者）和Live2D株式会社签订了长期合约，按照其要求提供正版的插件。
-> [关于ChatGPT，可以参考此wiki](#)
+> [关于ChatGPT，可以参考此wiki](https://github.com/jiangweifang/wp-live2d/wiki/ChatGPT%E7%9A%84%E4%BD%BF%E7%94%A8)
 
 > 付费后，请确保完整的登录了Wordpress后台，以便Token的正常通讯。
 
