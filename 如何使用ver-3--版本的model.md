@@ -6,7 +6,7 @@
 
 > 付费后，请确保完整的登录了Wordpress后台，以便Token的正常通讯。
 
-![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/660fe016-60f8-4044-8725-eda3e7c7266e)
+> ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/660fe016-60f8-4044-8725-eda3e7c7266e)
 
 2. 请正确的上传您自己制作的Live2D模型，通过B站各位UP主模型制作教学，您可以得知以下信息。
 
@@ -25,6 +25,12 @@
 或者https://cdn.jsdelivr.net/gh/live2d/CubismWebSamples@develop/Samples/Resources/Mao/Mao.model3.json
 > 但是即使您使用jsdelivr，仍然会被指向原始地址，所以在大陆地区不建议这样使用。
 
-> 2. 请将您得到的路径复制
+> 2. 请将您得到的路径复制到后台API部分:
 
-> 2. 模型皮肤（材质）：您需要控制您的模型材质，不要过大，建议到2048即可，否则加载模型的时间会很长。
+> ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/a0a5293a-4698-4b7b-97c1-d8c3d815bffd)
+
+> 使用您自己的模型将会导致前台无法切换模型，请在后台设置关闭那两个按钮。
+
+> 3. 模型皮肤（材质）：您需要控制您的模型材质，不要过大，建议到2048即可，否则加载模型的时间会很长。
+
+- 如果有什么问题可以在这里评论留言，我会继续补充文档。
