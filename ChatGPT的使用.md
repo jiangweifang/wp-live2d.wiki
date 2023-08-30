@@ -1,0 +1,24 @@
+感谢您使用我的插件。
+- 本插件中提供了ChatGPT的功能，您可以通过点击机器人和ChatGPT进行交互，但是由于ChatGPT是付费的，所以我在默认代码控制了ChatGPT的Token数量。
+
+当前设置为：`"MaxTokens": 200`
+
+历史对话为10条往复的Context（上下文）5条包含自己说的：
+
+例如：
+
+`我：你好`
+
+`AI：你好，有什么可以帮你`
+
+`我：使命召唤是一个什么游戏？`
+
+`AI：使命召唤是一个FPS游戏。`
+
+以上对话是2条。
+
+- 您可以通过[后台设置](https://www.live2dweb.com/Sites)将其修改为自己使用的Open AI API
+
+目前支持Azure OpenAI和Open AI官方接口，可以使用`gpt-3.5-turbo` `GPT-3.5-Turbo-0613` 和 `GPT-4`
+
+
