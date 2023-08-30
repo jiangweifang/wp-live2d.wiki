@@ -21,4 +21,6 @@
 
 目前支持Azure OpenAI和Open AI官方接口，可以使用`gpt-3.5-turbo` `GPT-3.5-Turbo-0613` 和 `GPT-4`
 
+![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/7ce6ce71-8814-44ac-9f0f-432ded2a4f83)
+
 
