@@ -23,4 +23,8 @@
 
 ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/7ce6ce71-8814-44ac-9f0f-432ded2a4f83)
 
+- Azure OpenAI 设置：
+
+![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/a914ea54-47d2-4f38-bd0d-993742bd8c59)
+
 
