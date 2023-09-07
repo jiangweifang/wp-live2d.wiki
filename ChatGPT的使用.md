@@ -25,10 +25,23 @@
 
 - Azure OpenAI 设置：
 1. Api Key 和 Endpoint(节点)：
-![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/a914ea54-47d2-4f38-bd0d-993742bd8c59)
+> 在Azure后台 Keys and Endpoint 中可以获取Key和Endpoint
+> 
+> 如下图所示Key可以二选一，Endpoint终结点是你这个实例的名称，而**不是**下面那个节点网址。
+> 
+> ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/a914ea54-47d2-4f38-bd0d-993742bd8c59)
 
 2. Model Name(部署的模型名称)：
-![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/4c6986d8-4592-4680-8732-4ea99984b4e5)
+> 进入 https://oai.azure.com/portal/
+> 
+> 创建模型后可以在Deployments中看到Deployment Name
+> 
+> ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/33fb36d2-12f6-4852-b328-cf6bbe957184)
+> 
+> 将此名称放入Model Name(部署的模型名称)中即可。
+> 
+> ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/4c6986d8-4592-4680-8732-4ea99984b4e5)
 
 3. Version(版本)：请参阅 https://learn.microsoft.com/zh-cn/azure/ai-services/openai/concepts/models#update--deploy-models-via-the-api
+> 目前所示的最新版本为`2023-05-01`可以填写此固定值。
 
