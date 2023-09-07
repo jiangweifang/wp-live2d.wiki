@@ -4,7 +4,7 @@
 
 关于：[ChatGPT的使用](https://github.com/jiangweifang/wp-live2d/wiki/ChatGPT%E7%9A%84%E4%BD%BF%E7%94%A8)。
 
-关于：[V3或更高版本的自定义模型的触摸区域](#)
+关于：[V3或更高版本的自定义模型的触摸区域](https://github.com/jiangweifang/wp-live2d/wiki/ver3%E6%88%96%E6%9B%B4%E9%AB%98%E7%89%88%E6%9C%AC%E7%9A%84%E8%A7%A6%E6%91%B8%E5%8C%BA%E5%9F%9F)
 
 注意事项：
 
