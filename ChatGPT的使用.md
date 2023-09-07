@@ -24,7 +24,11 @@
 ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/7ce6ce71-8814-44ac-9f0f-432ded2a4f83)
 
 - Azure OpenAI 设置：
-
+1. Api Key 和 Endpoint(节点)：
 ![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/a914ea54-47d2-4f38-bd0d-993742bd8c59)
 
+2. Model Name(部署的模型名称)：
+![image](https://github.com/jiangweifang/wp-live2d/assets/38683169/4c6986d8-4592-4680-8732-4ea99984b4e5)
+
+3. Version(版本)：请参阅 https://learn.microsoft.com/zh-cn/azure/ai-services/openai/concepts/models#update--deploy-models-via-the-api
 
