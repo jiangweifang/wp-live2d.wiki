@@ -4,6 +4,8 @@
 
 关于：[ChatGPT的使用](https://github.com/jiangweifang/wp-live2d/wiki/ChatGPT%E7%9A%84%E4%BD%BF%E7%94%A8)。
 
+关于：[V3或更高版本的自定义模型的触摸区域](#)
+
 注意事项：
 
 1. 请自行保护模型版权，我将会在2.0版本升级到可以放盗用的版本，在那之前，创意工坊不提供上传功能。
