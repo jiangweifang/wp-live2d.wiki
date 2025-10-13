@@ -6,6 +6,8 @@
 
 关于：[V3或更高版本的自定义模型的触摸区域](https://github.com/jiangweifang/wp-live2d/wiki/ver3%E6%88%96%E6%9B%B4%E9%AB%98%E7%89%88%E6%9C%AC%E7%9A%84%E8%A7%A6%E6%91%B8%E5%8C%BA%E5%9F%9F)
 
+关于：[自己搭建一个旧版模型服务器](https://github.com/fghrsh/live2d_api)
+
 注意事项：
 
 1. 请自行保护模型版权，我将会在2.0版本升级到可以防盗用的版本，在那之前，创意工坊不提供上传功能。
